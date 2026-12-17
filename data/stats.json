@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-17T03:31:44.395785+00:00",
+  "lastUpdated": "2026-12-17T10:31:47.046443+00:00",
   "marathonStart": "2025-10-27T00:00:00Z",
   "marathonEnd": "2025-11-24T00:00:00Z",
   "currentDay": 28,
-  "isLive": true,
+  "isLive": false,
   "stats": {
-    "totalFollowers": 3007598,
+    "totalFollowers": 3008371,
     "marathonFollowers": 0,
-    "marathonStartFollowers": 3007598,
+    "marathonStartFollowers": 3008371,
     "totalSubs": 0,
     "marathonSubs": 0,
     "totalBits": 0
